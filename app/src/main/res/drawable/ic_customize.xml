@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- White so it can be tinted. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:pathData="M5.3335 9.33325H17.3335M24.0002 9.33325H26.6668M5.3335 22.6666H9.3335M16.0002 22.6666H26.6668"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M20.6668 12.6667C22.5078 12.6667 24.0002 11.1743 24.0002 9.33333C24.0002 7.49238 22.5078 6 20.6668 6C18.8259 6 17.3335 7.49238 17.3335 9.33333C17.3335 11.1743 18.8259 12.6667 20.6668 12.6667Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12.6668 25.9999C14.5078 25.9999 16.0002 24.5075 16.0002 22.6666C16.0002 20.8256 14.5078 19.3333 12.6668 19.3333C10.8259 19.3333 9.3335 20.8256 9.3335 22.6666C9.3335 24.5075 10.8259 25.9999 12.6668 25.9999Z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

@@ -1,0 +1,62 @@
+<resources>
+    <!-- English is the default language; Chinese lives in values-zh/strings.xml. Any text added here
+         needs its Chinese twin there, and the Chinese font (res/font/noto_sans_sc.ttf) re-cut to include
+         any new characters. -->
+    <string name="app_name">Pomodoro Timer</string>
+
+    <!-- Timer panel -->
+    <string name="timer_title">POMODORO MASTER</string>
+    <string name="timer_session">Pomodoro Session</string>
+    <string name="timer_adjust_duration">ADJUST SESSION DURATION</string>
+    <string name="wheel_hours">hr</string>
+    <string name="wheel_minutes">min</string>
+    <string name="wheel_seconds">sec</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_start">Start</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+
+    <!-- Stop confirmation -->
+    <string name="stop_title">STOP THE SESSION?</string>
+    <string name="stop_message">The countdown will stop and go back to the time you set.</string>
+    <string name="stop_cancel">Cancel</string>
+    <string name="stop_confirm">Stop</string>
+
+    <!-- System notification when a countdown ends -->
+    <string name="notification_channel">Timer finished</string>
+    <string name="notification_title">Time\'s up!</string>
+    <string name="notification_text">Your Pomodoro session has ended.</string>
+
+    <!-- Customize panel -->
+    <string name="customize_title">CUSTOMIZE</string>
+    <string name="customize_timer_model">TIMER MODEL</string>
+    <string name="customize_alarm_sound">ALARM SOUND</string>
+    <string name="customize_language">LANGUAGE</string>
+    <string name="model_tomato">Tomato</string>
+    <string name="model_pumpkin">Pumpkin</string>
+    <string name="model_egg">Egg</string>
+    <string name="sound_classic_ring">Classic Ring</string>
+    <string name="sound_soft_chime">Soft Chime</string>
+    <string name="sound_bright_ding">Bright Ding</string>
+    <string name="sound_selected_hint">Plays when time is up</string>
+    <string name="sound_unselected_hint">Tap to select and hear it</string>
+    <!-- Each language is named in itself, whatever the language on show. -->
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_chinese" translatable="false">中文</string>
+    <string name="customize_locked">Model and sound are locked while the timer runs</string>
+
+    <!-- Intro card -->
+    <string name="intro_title">WHAT IS A POMODORO?</string>
+    <string name="intro_origin">The Pomodoro Technique is a way to stay focused, created by Francesco Cirillo in the late 1980s and named after his tomato-shaped kitchen timer.</string>
+    <string name="intro_how">Work on one task for 25 minutes, then take a 5-minute break. After four rounds, take a longer break of 15 to 30 minutes.</string>
+
+    <!-- Accessibility descriptions of icon-only buttons -->
+    <string name="cd_customize">Customize</string>
+    <string name="cd_intro">What is a Pomodoro?</string>
+    <string name="cd_hide_ui">Hide UI</string>
+    <string name="cd_show_ui">Show UI</string>
+    <string name="cd_close">Close</string>
+    <string name="cd_selected">Selected</string>
+    <string name="cd_preview">Preview</string>
+    <string name="cd_pause_preview">Pause preview</string>
+</resources>

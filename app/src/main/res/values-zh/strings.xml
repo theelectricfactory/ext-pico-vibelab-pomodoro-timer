@@ -1,0 +1,59 @@
+<resources>
+    <!-- Simplified Chinese. Used for every Chinese locale (zh-CN, zh-TW, zh-HK...), since the app
+         ships only Simplified. After changing a text here, re-cut the Chinese font
+         (res/font/noto_sans_sc.ttf) so it has every character. -->
+    <string name="app_name">番茄钟</string>
+
+    <!-- Timer panel -->
+    <string name="timer_title">番茄钟大师</string>
+    <string name="timer_session">番茄工作时段</string>
+    <string name="timer_adjust_duration">调整时段时长</string>
+    <string name="wheel_hours">时</string>
+    <string name="wheel_minutes">分</string>
+    <string name="wheel_seconds">秒</string>
+    <string name="action_stop">停止</string>
+    <string name="action_start">开始</string>
+    <string name="action_pause">暂停</string>
+    <string name="action_resume">继续</string>
+
+    <!-- Stop confirmation -->
+    <string name="stop_title">停止本次时段？</string>
+    <string name="stop_message">倒计时将停止，并回到你设置的时间。</string>
+    <string name="stop_cancel">取消</string>
+    <string name="stop_confirm">停止</string>
+
+    <!-- System notification when a countdown ends -->
+    <string name="notification_channel">计时结束</string>
+    <string name="notification_title">时间到！</string>
+    <string name="notification_text">本次番茄工作时段已结束。</string>
+
+    <!-- Customize panel -->
+    <string name="customize_title">自定义</string>
+    <string name="customize_timer_model">计时器模型</string>
+    <string name="customize_alarm_sound">提示音</string>
+    <string name="customize_language">语言</string>
+    <string name="model_tomato">番茄</string>
+    <string name="model_pumpkin">南瓜</string>
+    <string name="model_egg">鸡蛋</string>
+    <string name="sound_classic_ring">经典铃声</string>
+    <string name="sound_soft_chime">柔和钟声</string>
+    <string name="sound_bright_ding">清脆叮声</string>
+    <string name="sound_selected_hint">时间到时播放</string>
+    <string name="sound_unselected_hint">点按选择并试听</string>
+    <string name="customize_locked">计时进行中，模型和提示音暂时无法更改</string>
+
+    <!-- Intro card -->
+    <string name="intro_title">什么是番茄工作法？</string>
+    <string name="intro_origin">番茄工作法是一种帮助保持专注的方法，由弗朗切斯科·西里洛在 1980 年代末提出，名字来自他使用的番茄形状厨房计时器。</string>
+    <string name="intro_how">专注完成一项任务 25 分钟，然后休息 5 分钟。每完成四轮，休息较长的 15 到 30 分钟。</string>
+
+    <!-- Accessibility descriptions of icon-only buttons -->
+    <string name="cd_customize">自定义</string>
+    <string name="cd_intro">什么是番茄工作法？</string>
+    <string name="cd_hide_ui">隐藏界面</string>
+    <string name="cd_show_ui">显示界面</string>
+    <string name="cd_close">关闭</string>
+    <string name="cd_selected">已选择</string>
+    <string name="cd_preview">试听</string>
+    <string name="cd_pause_preview">暂停试听</string>
+</resources>

@@ -1,0 +1,247 @@
+#usda 1.0
+(
+    customLayerData = {
+        string Copyright = "Copyright 2022 - 2024 PICO. All rights reserved."
+        string RuntimeVersion = "Runtime V6.1.0.0.rls.25"
+        string Version = "Spatial Editor V6.1.7"
+    }
+    defaultPrim = "Root"
+    metersPerUnit = 1
+    upAxis = "Y"
+)
+
+def Xform "Root"
+{
+    reorder nameChildren = ["Egg_Timer_v2", "Pumpkin_Timer", "Tomato"]
+    quatf xformOp:orient = (1, 0, 0, 0) (
+        customData = {
+            float3 euler = (0, 0, 0)
+        }
+    )
+    float3 xformOp:scale = (0.6, 0.6, 0.6)
+    float3 xformOp:translate = (0, 0, 0)
+    uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+    def "Egg_Timer_v2" (
+        prepend references = @Egg_Timer_v2.usdz@
+    )
+    {
+        token visibility = "invisible"
+        quatf xformOp:orient = (-4.371139e-8, 0, 1, 0) (
+            customData = {
+                float3 euler = (0, 180, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "EggCream"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "EggPointerBlack"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "EggSeamBrown"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "EggDialFaceMat"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Pumpkin_Timer" (
+        prepend references = @Pumpkin_Timer.usdz@
+    )
+    {
+        token visibility = "invisible"
+        quatf xformOp:orient = (1, 0, 0, 0) (
+            customData = {
+                float3 euler = (0, 0, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "PumpkinOrange"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "PumpkinSeam"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "PointerWhite"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "StemBrown"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+        }
+    }
+
+    def "Tomato" (
+        prepend references = @Tomato.usdz@
+    )
+    {
+        quatf xformOp:orient = (-4.371139e-8, 0, 1, -0) (
+            customData = {
+                float3 euler = (0, 180, 0)
+            }
+        )
+        float3 xformOp:scale = (1, 1, 1)
+        float3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+        over "Materials"
+        {
+            over "TomatoRed"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "TomatoPointerWhite"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "TomatoSeam"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "TomatoLeafGreen"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+
+            over "TomatoNumbersDecal"
+            {
+                over "PreviewSurface"
+                {
+                    float inputs:clearcoat = 1
+                    float inputs:clearcoat.connect = None
+                    float inputs:clearcoatRoughness = 0.1
+                    float inputs:clearcoatRoughness.connect = None
+                    float inputs:roughness = 0.25
+                    float inputs:roughness.connect = None
+                }
+            }
+        }
+    }
+}
+

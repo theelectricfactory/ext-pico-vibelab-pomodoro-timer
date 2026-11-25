@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Info glyph, drawn to match the other icons (32 grid, 3-unit round strokes). White so it can be tinted. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="32"
+    android:viewportHeight="32">
+    <path
+        android:pathData="M16,3.5a12.5,12.5 0,1 1,0 25a12.5,12.5 0,1 1,0 -25z"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16,14.5V22.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M16,8.25a1.75,1.75 0,1 1,0 3.5a1.75,1.75 0,1 1,0 -3.5z"
+        android:fillColor="#FFFFFF" />
+</vector>
