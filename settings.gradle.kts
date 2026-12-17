@@ -31,4 +31,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "pomodorotimer"
 include(":app")
-include(":editor-asset")

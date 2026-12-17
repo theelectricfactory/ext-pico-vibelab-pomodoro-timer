@@ -1,0 +1,2570 @@
+{
+  "activeScenePath": "Sources/Scenes/MyScene.usda",
+  "detail": "full",
+  "scenes": [
+    {
+      "bundlePath": "Sources/Scenes/MyScene.usda",
+      "container": {
+        "appContainer": "WindowContainer",
+        "bounded": true,
+        "contentHost": "SpatialView",
+        "coordinateSystem": "right-handed, meters",
+        "editorType": "Volume",
+        "isDefault": false,
+        "showUISample": false,
+        "sizeDp": [
+          730,
+          754,
+          734
+        ],
+        "sizeMeters": [
+          0.5839999914169312,
+          0.6031999588012695,
+          0.5871999859809875
+        ],
+        "source": "editor-viewport-container-settings",
+        "spaceRequirement": "SharedSpace",
+        "unit": "DevicePoint",
+        "usageHint": "Use WindowContainer with SpatialView and keep loaded content inside the authored volume."
+      },
+      "entities": [
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2",
+          "name": "Egg_Timer_v2",
+          "parentPath": "Root",
+          "path": "Root/Egg_Timer_v2",
+          "protocolEntityId": "entity_188344924498821205",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              1,
+              0,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Egg_Timer_v2",
+          "path": "Root/Egg_Timer_v2/Materials",
+          "protocolEntityId": "entity_188344924498821206",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggCream",
+          "name": "EggCream",
+          "parentPath": "Root/Egg_Timer_v2/Materials",
+          "path": "Root/Egg_Timer_v2/Materials/EggCream",
+          "protocolEntityId": "entity_188344924498821207",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggPointerBlack",
+          "name": "EggPointerBlack",
+          "parentPath": "Root/Egg_Timer_v2/Materials",
+          "path": "Root/Egg_Timer_v2/Materials/EggPointerBlack",
+          "protocolEntityId": "entity_188344924498821208",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggSeamBrown",
+          "name": "EggSeamBrown",
+          "parentPath": "Root/Egg_Timer_v2/Materials",
+          "path": "Root/Egg_Timer_v2/Materials/EggSeamBrown",
+          "protocolEntityId": "entity_188344924498821209",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggDialFaceMat",
+          "name": "EggDialFaceMat",
+          "parentPath": "Root/Egg_Timer_v2/Materials",
+          "path": "Root/Egg_Timer_v2/Materials/EggDialFaceMat",
+          "protocolEntityId": "entity_188344924498821210",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base",
+          "name": "Egg_Base",
+          "parentPath": "Root/Egg_Timer_v2",
+          "path": "Root/Egg_Timer_v2/Egg_Base",
+          "protocolEntityId": "entity_188344924498821211",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_0",
+          "name": "Egg_Base_mesh_v2_001_0",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Base",
+          "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_0",
+          "protocolEntityId": "entity_188344924498821212",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_1",
+          "name": "Egg_Base_mesh_v2_001_1",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Base",
+          "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_1",
+          "protocolEntityId": "entity_188344924498821213",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_2",
+          "name": "Egg_Base_mesh_v2_001_2",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Base",
+          "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_2",
+          "protocolEntityId": "entity_188344924498821214",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial",
+          "name": "Egg_Dial",
+          "parentPath": "Root/Egg_Timer_v2",
+          "path": "Root/Egg_Timer_v2/Egg_Dial",
+          "protocolEntityId": "entity_188344924498821215",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_0",
+          "name": "Egg_Dial_mesh_v2_001_0",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Dial",
+          "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_0",
+          "protocolEntityId": "entity_188344924498821216",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_1",
+          "name": "Egg_Dial_mesh_v2_001_1",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Dial",
+          "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_1",
+          "protocolEntityId": "entity_188344924498821217",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_2",
+          "name": "Egg_Dial_mesh_v2_001_2",
+          "parentPath": "Root/Egg_Timer_v2/Egg_Dial",
+          "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_2",
+          "protocolEntityId": "entity_188344924498821218",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer",
+          "name": "Pumpkin_Timer",
+          "parentPath": "Root",
+          "path": "Root/Pumpkin_Timer",
+          "protocolEntityId": "entity_188344924498821219",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Pumpkin_Timer",
+          "path": "Root/Pumpkin_Timer/Materials",
+          "protocolEntityId": "entity_188344924498821220",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PumpkinOrange",
+          "name": "PumpkinOrange",
+          "parentPath": "Root/Pumpkin_Timer/Materials",
+          "path": "Root/Pumpkin_Timer/Materials/PumpkinOrange",
+          "protocolEntityId": "entity_188344924498821221",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PumpkinSeam",
+          "name": "PumpkinSeam",
+          "parentPath": "Root/Pumpkin_Timer/Materials",
+          "path": "Root/Pumpkin_Timer/Materials/PumpkinSeam",
+          "protocolEntityId": "entity_188344924498821222",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PointerWhite",
+          "name": "PointerWhite",
+          "parentPath": "Root/Pumpkin_Timer/Materials",
+          "path": "Root/Pumpkin_Timer/Materials/PointerWhite",
+          "protocolEntityId": "entity_188344924498821223",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/StemBrown",
+          "name": "StemBrown",
+          "parentPath": "Root/Pumpkin_Timer/Materials",
+          "path": "Root/Pumpkin_Timer/Materials/StemBrown",
+          "protocolEntityId": "entity_188344924498821224",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base",
+          "name": "Pumpkin_Base",
+          "parentPath": "Root/Pumpkin_Timer",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Base",
+          "protocolEntityId": "entity_188344924498821225",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_0",
+          "name": "Pumpkin_Base_mesh_0",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Base",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_0",
+          "protocolEntityId": "entity_188344924498821226",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_1",
+          "name": "Pumpkin_Base_mesh_1",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Base",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_1",
+          "protocolEntityId": "entity_188344924498821227",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_2",
+          "name": "Pumpkin_Base_mesh_2",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Base",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_2",
+          "protocolEntityId": "entity_188344924498821228",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial",
+          "name": "Pumpkin_Dial",
+          "parentPath": "Root/Pumpkin_Timer",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Dial",
+          "protocolEntityId": "entity_188344924498821229",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_0",
+          "name": "Pumpkin_Dial_mesh_0",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Dial",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_0",
+          "protocolEntityId": "entity_188344924498821230",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_1",
+          "name": "Pumpkin_Dial_mesh_1",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Dial",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_1",
+          "protocolEntityId": "entity_188344924498821231",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_2",
+          "name": "Pumpkin_Dial_mesh_2",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Dial",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_2",
+          "protocolEntityId": "entity_188344924498821232",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_3",
+          "name": "Pumpkin_Dial_mesh_3",
+          "parentPath": "Root/Pumpkin_Timer/Pumpkin_Dial",
+          "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_3",
+          "protocolEntityId": "entity_188344924498821233",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato",
+          "name": "Tomato",
+          "parentPath": "Root",
+          "path": "Root/Tomato",
+          "protocolEntityId": "entity_188344924498821234",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              1,
+              0,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials",
+          "name": "Materials",
+          "parentPath": "Root/Tomato",
+          "path": "Root/Tomato/Materials",
+          "protocolEntityId": "entity_188344924498821235",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials/TomatoRed",
+          "name": "TomatoRed",
+          "parentPath": "Root/Tomato/Materials",
+          "path": "Root/Tomato/Materials/TomatoRed",
+          "protocolEntityId": "entity_188344924498821236",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials/TomatoPointerWhite",
+          "name": "TomatoPointerWhite",
+          "parentPath": "Root/Tomato/Materials",
+          "path": "Root/Tomato/Materials/TomatoPointerWhite",
+          "protocolEntityId": "entity_188344924498821237",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials/TomatoSeam",
+          "name": "TomatoSeam",
+          "parentPath": "Root/Tomato/Materials",
+          "path": "Root/Tomato/Materials/TomatoSeam",
+          "protocolEntityId": "entity_188344924498821238",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials/TomatoLeafGreen",
+          "name": "TomatoLeafGreen",
+          "parentPath": "Root/Tomato/Materials",
+          "path": "Root/Tomato/Materials/TomatoLeafGreen",
+          "protocolEntityId": "entity_188344924498821239",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Materials/TomatoNumbersDecal",
+          "name": "TomatoNumbersDecal",
+          "parentPath": "Root/Tomato/Materials",
+          "path": "Root/Tomato/Materials/TomatoNumbersDecal",
+          "protocolEntityId": "entity_188344924498821240",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Base",
+          "name": "Tomato_Base",
+          "parentPath": "Root/Tomato",
+          "path": "Root/Tomato/Tomato_Base",
+          "protocolEntityId": "entity_188344924498821241",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_0",
+          "name": "Tomato_Base_mesh_0",
+          "parentPath": "Root/Tomato/Tomato_Base",
+          "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_0",
+          "protocolEntityId": "entity_188344924498821242",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_1",
+          "name": "Tomato_Base_mesh_1",
+          "parentPath": "Root/Tomato/Tomato_Base",
+          "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_1",
+          "protocolEntityId": "entity_188344924498821243",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_2",
+          "name": "Tomato_Base_mesh_2",
+          "parentPath": "Root/Tomato/Tomato_Base",
+          "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_2",
+          "protocolEntityId": "entity_188344924498821244",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Dial",
+          "name": "Tomato_Dial",
+          "parentPath": "Root/Tomato",
+          "path": "Root/Tomato/Tomato_Dial",
+          "protocolEntityId": "entity_188344924498821245",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_0",
+          "name": "Tomato_Dial_mesh_0",
+          "parentPath": "Root/Tomato/Tomato_Dial",
+          "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_0",
+          "protocolEntityId": "entity_188344924498821246",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_1",
+          "name": "Tomato_Dial_mesh_1",
+          "parentPath": "Root/Tomato/Tomato_Dial",
+          "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_1",
+          "protocolEntityId": "entity_188344924498821247",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "bounds": null,
+          "components": [],
+          "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_2",
+          "name": "Tomato_Dial_mesh_2",
+          "parentPath": "Root/Tomato/Tomato_Dial",
+          "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_2",
+          "protocolEntityId": "entity_188344924498821248",
+          "resources": {},
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "entityCount": 44,
+      "guid": "30f7ba5f-7d3a-4e38-b59e-70ae0d6acdf2",
+      "hierarchy": [
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggCream",
+                  "name": "EggCream",
+                  "path": "Root/Egg_Timer_v2/Materials/EggCream",
+                  "protocolEntityId": "entity_188344924498821207",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggPointerBlack",
+                  "name": "EggPointerBlack",
+                  "path": "Root/Egg_Timer_v2/Materials/EggPointerBlack",
+                  "protocolEntityId": "entity_188344924498821208",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggSeamBrown",
+                  "name": "EggSeamBrown",
+                  "path": "Root/Egg_Timer_v2/Materials/EggSeamBrown",
+                  "protocolEntityId": "entity_188344924498821209",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials/EggDialFaceMat",
+                  "name": "EggDialFaceMat",
+                  "path": "Root/Egg_Timer_v2/Materials/EggDialFaceMat",
+                  "protocolEntityId": "entity_188344924498821210",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Egg_Timer_v2/Materials",
+              "name": "Materials",
+              "path": "Root/Egg_Timer_v2/Materials",
+              "protocolEntityId": "entity_188344924498821206",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_0",
+                  "name": "Egg_Base_mesh_v2_001_0",
+                  "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_0",
+                  "protocolEntityId": "entity_188344924498821212",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_1",
+                  "name": "Egg_Base_mesh_v2_001_1",
+                  "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_1",
+                  "protocolEntityId": "entity_188344924498821213",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_2",
+                  "name": "Egg_Base_mesh_v2_001_2",
+                  "path": "Root/Egg_Timer_v2/Egg_Base/Egg_Base_mesh_v2_001_2",
+                  "protocolEntityId": "entity_188344924498821214",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Base",
+              "name": "Egg_Base",
+              "path": "Root/Egg_Timer_v2/Egg_Base",
+              "protocolEntityId": "entity_188344924498821211",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_0",
+                  "name": "Egg_Dial_mesh_v2_001_0",
+                  "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_0",
+                  "protocolEntityId": "entity_188344924498821216",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_1",
+                  "name": "Egg_Dial_mesh_v2_001_1",
+                  "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_1",
+                  "protocolEntityId": "entity_188344924498821217",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_2",
+                  "name": "Egg_Dial_mesh_v2_001_2",
+                  "path": "Root/Egg_Timer_v2/Egg_Dial/Egg_Dial_mesh_v2_001_2",
+                  "protocolEntityId": "entity_188344924498821218",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Egg_Timer_v2/Egg_Dial",
+              "name": "Egg_Dial",
+              "path": "Root/Egg_Timer_v2/Egg_Dial",
+              "protocolEntityId": "entity_188344924498821215",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Egg_Timer_v2",
+          "name": "Egg_Timer_v2",
+          "path": "Root/Egg_Timer_v2",
+          "protocolEntityId": "entity_188344924498821205",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              1,
+              0,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": false,
+          "children": [
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PumpkinOrange",
+                  "name": "PumpkinOrange",
+                  "path": "Root/Pumpkin_Timer/Materials/PumpkinOrange",
+                  "protocolEntityId": "entity_188344924498821221",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PumpkinSeam",
+                  "name": "PumpkinSeam",
+                  "path": "Root/Pumpkin_Timer/Materials/PumpkinSeam",
+                  "protocolEntityId": "entity_188344924498821222",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/PointerWhite",
+                  "name": "PointerWhite",
+                  "path": "Root/Pumpkin_Timer/Materials/PointerWhite",
+                  "protocolEntityId": "entity_188344924498821223",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials/StemBrown",
+                  "name": "StemBrown",
+                  "path": "Root/Pumpkin_Timer/Materials/StemBrown",
+                  "protocolEntityId": "entity_188344924498821224",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Pumpkin_Timer/Materials",
+              "name": "Materials",
+              "path": "Root/Pumpkin_Timer/Materials",
+              "protocolEntityId": "entity_188344924498821220",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_0",
+                  "name": "Pumpkin_Base_mesh_0",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_0",
+                  "protocolEntityId": "entity_188344924498821226",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_1",
+                  "name": "Pumpkin_Base_mesh_1",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_1",
+                  "protocolEntityId": "entity_188344924498821227",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_2",
+                  "name": "Pumpkin_Base_mesh_2",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Base/Pumpkin_Base_mesh_2",
+                  "protocolEntityId": "entity_188344924498821228",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Base",
+              "name": "Pumpkin_Base",
+              "path": "Root/Pumpkin_Timer/Pumpkin_Base",
+              "protocolEntityId": "entity_188344924498821225",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": false,
+              "children": [
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_0",
+                  "name": "Pumpkin_Dial_mesh_0",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_0",
+                  "protocolEntityId": "entity_188344924498821230",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_1",
+                  "name": "Pumpkin_Dial_mesh_1",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_1",
+                  "protocolEntityId": "entity_188344924498821231",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_2",
+                  "name": "Pumpkin_Dial_mesh_2",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_2",
+                  "protocolEntityId": "entity_188344924498821232",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": false,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_3",
+                  "name": "Pumpkin_Dial_mesh_3",
+                  "path": "Root/Pumpkin_Timer/Pumpkin_Dial/Pumpkin_Dial_mesh_3",
+                  "protocolEntityId": "entity_188344924498821233",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Pumpkin_Timer/Pumpkin_Dial",
+              "name": "Pumpkin_Dial",
+              "path": "Root/Pumpkin_Timer/Pumpkin_Dial",
+              "protocolEntityId": "entity_188344924498821229",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Pumpkin_Timer",
+          "name": "Pumpkin_Timer",
+          "path": "Root/Pumpkin_Timer",
+          "protocolEntityId": "entity_188344924498821219",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        },
+        {
+          "active": true,
+          "children": [
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Materials/TomatoRed",
+                  "name": "TomatoRed",
+                  "path": "Root/Tomato/Materials/TomatoRed",
+                  "protocolEntityId": "entity_188344924498821236",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Materials/TomatoPointerWhite",
+                  "name": "TomatoPointerWhite",
+                  "path": "Root/Tomato/Materials/TomatoPointerWhite",
+                  "protocolEntityId": "entity_188344924498821237",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Materials/TomatoSeam",
+                  "name": "TomatoSeam",
+                  "path": "Root/Tomato/Materials/TomatoSeam",
+                  "protocolEntityId": "entity_188344924498821238",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Materials/TomatoLeafGreen",
+                  "name": "TomatoLeafGreen",
+                  "path": "Root/Tomato/Materials/TomatoLeafGreen",
+                  "protocolEntityId": "entity_188344924498821239",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Materials/TomatoNumbersDecal",
+                  "name": "TomatoNumbersDecal",
+                  "path": "Root/Tomato/Materials/TomatoNumbersDecal",
+                  "protocolEntityId": "entity_188344924498821240",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Tomato/Materials",
+              "name": "Materials",
+              "path": "Root/Tomato/Materials",
+              "protocolEntityId": "entity_188344924498821235",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_0",
+                  "name": "Tomato_Base_mesh_0",
+                  "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_0",
+                  "protocolEntityId": "entity_188344924498821242",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_1",
+                  "name": "Tomato_Base_mesh_1",
+                  "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_1",
+                  "protocolEntityId": "entity_188344924498821243",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Base/Tomato_Base_mesh_2",
+                  "name": "Tomato_Base_mesh_2",
+                  "path": "Root/Tomato/Tomato_Base/Tomato_Base_mesh_2",
+                  "protocolEntityId": "entity_188344924498821244",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Tomato/Tomato_Base",
+              "name": "Tomato_Base",
+              "path": "Root/Tomato/Tomato_Base",
+              "protocolEntityId": "entity_188344924498821241",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            },
+            {
+              "active": true,
+              "children": [
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_0",
+                  "name": "Tomato_Dial_mesh_0",
+                  "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_0",
+                  "protocolEntityId": "entity_188344924498821246",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_1",
+                  "name": "Tomato_Dial_mesh_1",
+                  "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_1",
+                  "protocolEntityId": "entity_188344924498821247",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                },
+                {
+                  "active": true,
+                  "children": [],
+                  "entityId": "scene:myscene:Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_2",
+                  "name": "Tomato_Dial_mesh_2",
+                  "path": "Root/Tomato/Tomato_Dial/Tomato_Dial_mesh_2",
+                  "protocolEntityId": "entity_188344924498821248",
+                  "transform": {
+                    "position": [
+                      0,
+                      0,
+                      0
+                    ],
+                    "rotation": [
+                      0,
+                      0,
+                      0,
+                      1
+                    ],
+                    "scale": [
+                      1,
+                      1,
+                      1
+                    ]
+                  },
+                  "type": "Entity"
+                }
+              ],
+              "entityId": "scene:myscene:Root/Tomato/Tomato_Dial",
+              "name": "Tomato_Dial",
+              "path": "Root/Tomato/Tomato_Dial",
+              "protocolEntityId": "entity_188344924498821245",
+              "transform": {
+                "position": [
+                  0,
+                  0,
+                  0
+                ],
+                "rotation": [
+                  0,
+                  0,
+                  0,
+                  1
+                ],
+                "scale": [
+                  1,
+                  1,
+                  1
+                ]
+              },
+              "type": "Entity"
+            }
+          ],
+          "entityId": "scene:myscene:Root/Tomato",
+          "name": "Tomato",
+          "path": "Root/Tomato",
+          "protocolEntityId": "entity_188344924498821234",
+          "transform": {
+            "position": [
+              0,
+              0,
+              0
+            ],
+            "rotation": [
+              0,
+              1,
+              0,
+              -4.371138828673793e-8
+            ],
+            "scale": [
+              1,
+              1,
+              1
+            ]
+          },
+          "type": "Entity"
+        }
+      ],
+      "id": "scene:myscene",
+      "name": "MyScene",
+      "rootCount": 3,
+      "sourcePath": "Sources/Scenes/MyScene.usda",
+      "warnings": [],
+      "runtimeSceneKey": "Scenes/MyScene"
+    }
+  ],
+  "schemaVersion": "0.1",
+  "scope": "bundle_scenes",
+  "source": "pack_editor_bundle",
+  "sourceTool": "export_bundle_scene_manifest",
+  "warnings": [],
+  "runtimeSceneRoot": "Sources"
+}

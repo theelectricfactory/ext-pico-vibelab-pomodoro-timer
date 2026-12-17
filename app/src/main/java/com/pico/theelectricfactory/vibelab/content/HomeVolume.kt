@@ -32,7 +32,7 @@ import kotlin.math.cos
 import kotlin.math.sin
 
 /**
- * The app's root 3D content: the authored scene (the 3D timers, from `:editor-asset` — see
+ * The app's root 3D content: the authored scene (the 3D timers — see
  * [loadEditorScene] and [TimerScene]) with the timer panel, the Customize panel and the Show UI chip.
  *
  * The panel pattern: `attachments` declares each panel with an `id`, `initial` looks the same `id`
